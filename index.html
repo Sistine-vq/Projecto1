@@ -8,6 +8,16 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Libre+Franklin:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="estilos.css">
+  <style>
+    /* Sección "Pruebe el modelo" */
+    #modelo .modelo-frame { margin-top: 32px; border-radius: 12px; overflow: hidden; }
+    #modelo iframe { display: block; width: 100%; height: 900px; border: 0; border-radius: 12px; }
+    #modelo .modelo-nota { margin-top: 16px; font-size: 14px; opacity: .8; }
+    #modelo .modelo-nota a { text-decoration: underline; }
+    @media (max-width: 600px) {
+      #modelo iframe { height: 1700px; }
+    }
+  </style>
 </head>
 <body>
 
@@ -17,6 +27,7 @@
     <a href="#bodegas">Para bodegas</a>
     <a href="#consumidores">Para consumidores</a>
     <a href="#funciona">Cómo funciona</a>
+    <a href="#modelo">Pruebe el modelo</a>
   </nav>
   <a href="#acceso" class="nav-cta">Solicitar acceso</a>
 </header>
@@ -110,6 +121,20 @@
     </div>
   </section>
 
+  <section class="modelo section" id="modelo">
+    <div class="section-head">
+      <div><p class="kicker">04 / PRUEBE EL MODELO</p><h2>Un modelo que <i>apoya</i><br>la decisión.</h2></div>
+      <p>Ingrese las mediciones de laboratorio de su lote y el modelo estima si el vino alcanzaría calidad alta. La decisión final siempre la toma el enólogo.</p>
+    </div>
+    <div class="modelo-frame">
+      <iframe
+        src="https://sommtempo-modelo-app.streamlit.app/?embed=true"
+        title="Simulador de calidad del vino de Sommtempo"
+        loading="lazy"></iframe>
+    </div>
+    <p class="modelo-nota">¿No carga? <a href="https://sommtempo-modelo-app.streamlit.app" target="_blank" rel="noopener">Ábralo en una pestaña nueva</a>. Si la aplicación estuvo inactiva, puede tardar unos segundos en despertar. Modelo entrenado con el conjunto Wine Quality de la UCI (Cortez et al., 2009).</p>
+  </section>
+
   <section class="final" id="acceso">
     <div class="final-image"></div><div class="final-shade"></div>
     <div class="final-copy"><p class="kicker white">SOMMTEMPO</p><h2>Cría con memoria.<br><i>Elige con criterio.</i></h2><a class="btn white-btn" href="mailto:hola@sommtempo.pe">Solicitar acceso</a></div>
@@ -118,7 +143,7 @@
 
 <footer class="footer">
   <a class="logo" href="#inicio">Sommtempo<span>.</span></a>
-  <div class="foot-links"><a href="#bodegas">Para bodegas</a><a href="#consumidores">Para consumidores</a><a href="#funciona">Cómo funciona</a></div>
+  <div class="foot-links"><a href="#bodegas">Para bodegas</a><a href="#consumidores">Para consumidores</a><a href="#funciona">Cómo funciona</a><a href="#modelo">Pruebe el modelo</a></div>
   <div class="contact"><a href="mailto:hola@sommtempo.pe">hola@sommtempo.pe</a><span>Lima, Perú</span></div>
   <small>© 2026 Sommtempo · Bitácora digital de crianza y recomendación.</small>
 </footer>
